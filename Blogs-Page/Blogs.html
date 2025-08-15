@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./Blogs.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="mainDIVBlogs">
+      <div class="firstDivBlogs">
+        <!-- image section on top is here -->
+        <div class="imagesDiv">
+          <div class="slide active">
+            <img src="./Assets/PNGs/img1.png" alt="Slide 1" />
+            <div class="overlay">
+              <h2>"Insights That Inspire"</h2>
+              <p>
+                Explore fresh ideas, expert tips, and real stories to fuel your
+                creativity and keep you ahead in the digital world
+              </p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="./Assets/PNGs/img1.png" alt="Slide 2" />
+            <div class="overlay">
+              <h2>"Creative Energy"</h2>
+              <p>
+                Find inspiration and knowledge to push your creative boundaries
+                every day
+              </p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="./Assets/PNGs/img1.png" alt="Slide 3" />
+            <div class="overlay">
+              <h2>"Ideas in Action"</h2>
+              <p>
+                Turn your concepts into reality with practical tips and
+                strategies
+              </p>
+            </div>
+          </div>
+
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+        <!-- image section on top is here -->
+
+        <div class="BlogsDiv">
+          <h1>Blogs</h1>
+          <div class="BlogCards">
+            <div
+              id="cards-container"
+              class="d-flex flex-wrap gap-3 justify-content-center"
+            ></div>
+
+            <template id="card-template">
+              <div class="card" style="width: 20rem; border: none">
+                <img
+                  src="./Assets/PNGs/card-img-top.png"
+                  class="card-img-top"
+                  alt="Laptop with notes"
+                />
+                <div class="card-body" style="padding: 1rem">
+                  <h5 class="card-title" style="font-weight: 600">
+                    Insights That Inspire
+                    <span>
+                      <img
+                        src="./Assets/SVGs/Arrow.svg"
+                        alt="arrow"
+                        id="arroyBlogs"
+                      />
+                    </span>
+                  </h5>
+                  <p
+                    class="card-text"
+                    style="color: #555; font-size: 0.9rem; line-height: 1.4"
+                  >
+                    Explore fresh ideas, expert tips, and real stories to fuel
+                    your creativity and keep you ahead in the digital world
+                  </p>
+                </div>
+              </div>
+            </template>
+
+            <script>
+              const container = document.getElementById("cards-container");
+              const template = document.getElementById("card-template").content;
+
+              for (let i = 0; i < 12; i++) {
+                container.appendChild(template.cloneNode(true));
+              }
+            </script>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./Blogs.js"></script>
+  </body>
+</html>
